@@ -1,0 +1,16 @@
+{
+  "name": "ides",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "next dev --port 3200",
+    "build": "next build",
+    "start": "next start --port 3200",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types src/lib/*.test.ts",
+    "check": "node --experimental-strip-types scripts/check.ts",
+    "scan": "node --experimental-strip-types scripts/scan.ts"
+  }
+}
