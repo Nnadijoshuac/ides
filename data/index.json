@@ -1,0 +1,3410 @@
+{
+ "scannedAt": "2026-12-07T17:55:46.652Z",
+ "summary": {
+  "scanned": 215,
+  "blocked": 55,
+  "exposed": 73,
+  "ready": 87,
+  "pq": 176
+ },
+ "rows": [
+  {
+   "host": "google.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "youtube.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "apple.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Apple Public EV Server ECC CA 1 - G1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "apple.com (ECDSA P-256)",
+    "Apple Public EV Server ECC CA 1 - G1 (ECDSA P-256)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "microsoft.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "microsoft.com (RSA 2048)",
+    "Microsoft TLS G2 RSA CA OCSP 10 (RSA 4096)",
+    "Microsoft TLS RSA Root G2 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "amazon.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.peg.a2z.com (RSA 2048)",
+    "GeoTrust TLS RSA CA G1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)",
+    "VeriSign Class 3 Public Primary Certification Authority - G5 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "meta.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.meta.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "netflix.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.netflix.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "icloud.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Apple Public Server ECC CA 1 - G1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "icloud.com (ECDSA P-256)",
+    "Apple Public Server ECC CA 1 - G1 (ECDSA P-256)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "outlook.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "outlook.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "office.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "m365.cloud.microsoft (RSA 2048)",
+    "Microsoft TLS G2 RSA CA OCSP 10 (RSA 4096)",
+    "Microsoft TLS RSA Root G2 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bing.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.bing.com (RSA 2048)",
+    "Microsoft TLS G2 RSA CA OCSP 16 (RSA 4096)",
+    "Microsoft TLS RSA Root G2 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "yahoo.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "yahoo.com (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "zoom.us",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.zoom.us (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)",
+    "DigiCert Global Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "dropbox.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.app.dropbox.com (ECDSA P-256)",
+    "DigiCert G5 TLS ECC SHA384 2021 CA1 (ECDSA P-384)",
+    "DigiCert TLS ECC P384 Root G5 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "adobe.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.adobe.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "salesforce.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "salesforce.com (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "oracle.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "oracle.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "ibm.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "ibm.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "samsung.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.samsung.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "spotify.com",
+   "group": "Big tech",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.spotify.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "openai.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "openai.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "chatgpt.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "chatgpt.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "api.openai.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "api.openai.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "anthropic.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "anthropic.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "claude.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "claude.ai (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "api.anthropic.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "api.anthropic.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "gemini.google.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "huggingface.co",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "huggingface.co (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "perplexity.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "perplexity.ai (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "mistral.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "mistral.ai (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "x.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "x.ai (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "midjourney.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "midjourney.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "replicate.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "replicate.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cohere.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "cohere.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "groq.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "groq.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "together.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "together.ai (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "elevenlabs.io",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "elevenlabs.io (RSA 2048)",
+    "WR3 (RSA 2048)",
+    "GTS Root R1 (RSA 4096)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "character.ai",
+   "group": "AI",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "character.ai (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cursor.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "cursor.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "runwayml.com",
+   "group": "AI",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "runwayml.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "github.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": "Sectigo Public Server Authentication CA DV E36",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "github.com (ECDSA P-256)",
+    "Sectigo Public Server Authentication CA DV E36 (ECDSA P-256)",
+    "Sectigo Public Server Authentication Root E46 (ECDSA P-384)",
+    "USERTrust ECC Certification Authority (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "api.github.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": "Sectigo Public Server Authentication CA DV E36",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.github.com (ECDSA P-256)",
+    "Sectigo Public Server Authentication CA DV E36 (ECDSA P-256)",
+    "Sectigo Public Server Authentication Root E46 (ECDSA P-384)",
+    "USERTrust ECC Certification Authority (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "gitlab.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "gitlab.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA DV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "bitbucket.org",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Amazon ECDSA 256 S17",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.bitbucket.org (ECDSA P-256)",
+    "Amazon ECDSA 256 S17 (ECDSA P-256)",
+    "Amazon Root CA 3 (ECDSA P-256)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "stackoverflow.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "stackoverflow.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "npmjs.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "npmjs.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "registry.npmjs.org",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "npmjs.org (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "pypi.org",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "pypi.org (RSA 2048)",
+    "GlobalSign Atlas R3 DV TLS CA 2025 Q4 (RSA 2048)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "vercel.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.vercel.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "netlify.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "netlify.com (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cloudflare.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "cloudflare.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "heroku.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "heroku.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "render.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "render.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "fly.io",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "fly.io (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "railway.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "railway.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "supabase.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "supabase.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "firebase.google.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "docker.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "docker.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "hub.docker.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "hub.docker.com (ECDSA P-256)",
+    "YE1 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "aws.amazon.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "aws.amazon.com (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "azure.microsoft.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "azure.microsoft.com (RSA 2048)",
+    "Microsoft TLS G2 RSA CA OCSP 04 (RSA 4096)",
+    "Microsoft TLS RSA Root G2 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cloud.google.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "digitalocean.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "digitalocean.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "stripe.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "stripe.com (ECDSA P-256)",
+    "DigiCert G5 TLS ECC SHA384 2021 CA1 (ECDSA P-384)",
+    "DigiCert TLS ECC P384 Root G5 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "api.stripe.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "api.stripe.com (RSA 2048)",
+    "DigiCert Assured ID G2 TLS RSA4096 SHA256 2026 CA2 (RSA 4096)",
+    "DigiCert Assured ID Root G2 (RSA 2048)",
+    "DigiCert High Assurance EV Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "twilio.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.twilio.com (RSA 2048)",
+    "Amazon RSA 2048 S19 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "sentry.io",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "sentry.io (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "datadoghq.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.datadoghq.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "linear.app",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "linear.app (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "figma.com",
+   "group": "Developers",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "ECDSA P-384",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.figma.com (ECDSA P-384)",
+    "Amazon ECDSA 384 S28 (ECDSA P-384)",
+    "Amazon Root CA 4 (ECDSA P-384)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "chase.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.chase.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bankofamerica.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "bankofamerica.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "wellsfargo.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "wellsfargo.com (RSA 2048)",
+    "Wells Fargo Public Trust Certification Authority 01 G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "citi.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.citi.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "capitalone.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "capitalone.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "usbank.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "supplierpreferpay.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "americanexpress.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.americanexpress.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "discover.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.discover.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "paypal.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "paypal.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "venmo.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "ops.venmo.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cash.app",
+   "group": "Money",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "cash.app (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "wise.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "wise.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "revolut.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "revolut.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "schwab.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.schwab.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "fidelity.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.fidelity.com (RSA 2048)",
+    "DigiCert EV RSA CA G2 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "vanguard.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.vanguard.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "robinhood.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "robinhood.com (RSA 2048)",
+    "Amazon RSA 2048 S23 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "sofi.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.sofi.com (RSA 2048)",
+    "GoDaddy TLS Intermediate CA DV - R1v1 (RSA 4096)",
+    "GoDaddy TLS Root CA - R1 (RSA 4096)",
+    "Go Daddy Root Certificate Authority - G2 (RSA 2048)",
+    "The Go Daddy Group, Inc. (RSA 2048)"
+   ]
+  },
+  {
+   "host": "chime.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "chime.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "visa.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Cloudflare TLS Issuing ECC CA 3",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "visa.com (ECDSA P-256)",
+    "Cloudflare TLS Issuing ECC CA 3 (ECDSA P-256)",
+    "SSL.com TLS Transit ECC CA R2 (ECDSA P-384)",
+    "SSL.com TLS ECC Root CA 2022 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "mastercard.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.mastercard.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "klarna.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "klarna.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "affirm.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "affirm.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "intuit.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "mktg.intuit.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "turbotax.intuit.com",
+   "group": "Money",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "turbotax-prod.intuit.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "coinbase.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "coinbase.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "binance.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.binance.com (RSA 2048)",
+    "GeoTrust TLS RSA CA G1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "kraken.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "kraken.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "metamask.io",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "metamask.io (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "phantom.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "phantom.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "uniswap.org",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "uniswap.org (RSA 2048)",
+    "Amazon RSA 2048 S22 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "etherscan.io",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "etherscan.io (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "solana.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "solana.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "base.org",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "base.org (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "ledger.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "ledger.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "opensea.io",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "opensea.io (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "polymarket.com",
+   "group": "Crypto",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "polymarket.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "walmart.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.walmart.com (ECDSA P-256)",
+    "GlobalSign GCC E46 OV TLS CA 2025 (ECDSA P-384)",
+    "GlobalSign Root E46 (ECDSA P-384)",
+    "GlobalSign (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "target.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "sites.target.com (RSA 2048)",
+    "GlobalSign Atlas R46 OV TLS CA 2026 Q3 (RSA 4096)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bestbuy.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.bestbuy.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "ebay.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "ebay.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R40 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "etsy.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.etsystatic.com (RSA 2048)",
+    "GlobalSign Atlas R46 DV TLS CA 2026 Q4 (RSA 4096)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "shopify.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "shopify.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "costco.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.costco.com (RSA 2048)",
+    "Certainly Intermediate R1 (RSA 2048)",
+    "Starfield Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "homedepot.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "homedepot.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "lowes.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Sectigo Public Server Authentication CA OV E36",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "www1.lowes.com (ECDSA P-256)",
+    "Sectigo Public Server Authentication CA OV E36 (ECDSA P-256)",
+    "Sectigo Public Server Authentication Root E46 (ECDSA P-384)",
+    "USERTrust ECC Certification Authority (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "ikea.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "ikea.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "nike.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "nike.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "wayfair.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "wayfair.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "instacart.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "instacart.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "doordash.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "doordash.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "ubereats.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "ubereats.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "uber.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.uber.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "lyft.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "lyft.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "airbnb.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "airbnb.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "booking.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.booking.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "expedia.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "expedia.com (ECDSA P-256)",
+    "YE1 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "temu.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.temu.com (RSA 2048)",
+    "GoDaddy TLS Intermediate CA DV - R1v1 (RSA 4096)",
+    "GoDaddy TLS Root CA - R1 (RSA 4096)",
+    "Go Daddy Root Certificate Authority - G2 (RSA 2048)",
+    "The Go Daddy Group, Inc. (RSA 2048)"
+   ]
+  },
+  {
+   "host": "shein.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.shein.com (RSA 2048)",
+    "DigiCert Secure Site OV G2 TLS CN RSA4096 SHA256 2022 CA1 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)",
+    "DigiCert Global Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "aliexpress.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.aliexpress.com (ECDSA P-256)",
+    "GlobalSign GCC R46 OV TLS CA 2025 (RSA 2048)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "kroger.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "kroger.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "cvs.com",
+   "group": "Shopping",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.cvs.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "x.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.x.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "facebook.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.facebook.com (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "instagram.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.instagram.com (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "whatsapp.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.whatsapp.net (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "web.whatsapp.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.whatsapp.net (ECDSA P-256)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "tiktok.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.tiktok.com (ECDSA P-256)",
+    "GeoTrust TLS RSA CA G1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "reddit.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.reddit.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "linkedin.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "linkedin.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "discord.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "discord.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "telegram.org",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.telegram.org (RSA 2048)",
+    "GoDaddy TLS Intermediate CA DV - R1v1 (RSA 4096)",
+    "GoDaddy TLS Root CA - R1 (RSA 4096)",
+    "Go Daddy Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "web.telegram.org",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.web.telegram.org (RSA 2048)",
+    "GoDaddy TLS Intermediate CA DV - R1v1 (RSA 4096)",
+    "GoDaddy TLS Root CA - R1 (RSA 4096)",
+    "Go Daddy Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "snapchat.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.snap.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "pinterest.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.pinterest.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "threads.net",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.threads.net (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bsky.app",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "bsky.app (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "twitch.tv",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "twitch.tv (RSA 2048)",
+    "GlobalSign Atlas R46 DV TLS CA 2026 Q3 (RSA 4096)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "signal.org",
+   "group": "Social",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "signal.org (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "tumblr.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "tumblr.com (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "quora.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "quora.com (RSA 2048)",
+    "WR1 (RSA 2048)",
+    "GTS Root R1 (RSA 4096)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "medium.com",
+   "group": "Social",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "medium.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "nytimes.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "nytimes.com (RSA 2048)",
+    "Thawte TLS RSA CA G1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "washingtonpost.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.washingtonpost.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "wsj.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "online.wsj.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cnn.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "ECDSA P-384",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "cnn.com (ECDSA P-384)",
+    "GlobalSign Atlas E46 OV TLS CA 2026 Q3 (ECDSA P-384)",
+    "GlobalSign Root E46 (ECDSA P-384)",
+    "GlobalSign (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "bbc.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.bbc.com (RSA 2048)",
+    "GlobalSign GCC R46 OV TLS CA 2025 (RSA 2048)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bbc.co.uk",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.bbc.com (RSA 2048)",
+    "GlobalSign GCC R46 OV TLS CA 2025 (RSA 2048)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "theguardian.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "theguardian.com (RSA 2048)",
+    "GlobalSign Atlas R46 DV TLS CA 2026 Q3 (RSA 4096)",
+    "GlobalSign Root R46 (RSA 4096)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "reuters.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "thomsonreuters.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R40 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "apnews.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "apnews.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "bloomberg.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "wmkt1.cirrus.bloomberg.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cnbc.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "cnbc.com (ECDSA P-256)",
+    "YE1 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "foxnews.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "foxnews.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "npr.org",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "npr.org (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "techcrunch.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "techcrunch.com (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "theverge.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.eater.com (RSA 2048)",
+    "GlobalSign Atlas R3 DV TLS CA 2026 Q2 (RSA 2048)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "wired.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "admexico.com.mx (RSA 2048)",
+    "Amazon RSA 2048 S23 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "arstechnica.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.arstechnica.com (RSA 2048)",
+    "Amazon RSA 2048 S19 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "news.ycombinator.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "news.ycombinator.com (ECDSA P-256)",
+    "YE1 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "espn.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "editions.espn.com (RSA 2048)",
+    "Amazon RSA 2048 S19 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "weather.com",
+   "group": "News",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "weather.com (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "usa.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 4096",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "firstgov.gov (RSA 4096)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "irs.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 4096",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "irs.gov (RSA 4096)",
+    "Entrust OV TLS Issuing RSA CA 2 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "ssa.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.ssa.gov (RSA 2048)"
+   ]
+  },
+  {
+   "host": "login.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "login.gov (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "healthcare.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.healthcare.gov (RSA 2048)",
+    "GeoTrust TLS RSA CA G1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "cdc.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.cdc.gov (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "nih.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.nih.gov (RSA 2048)",
+    "Go Daddy Secure Certificate Authority - G2 (RSA 2048)",
+    "Go Daddy Root Certificate Authority - G2 (RSA 2048)",
+    "The Go Daddy Group, Inc. (RSA 2048)"
+   ]
+  },
+  {
+   "host": "whitehouse.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "whitehouse.gov (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "nasa.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "nasa.gov (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "gov.uk",
+   "group": "Government",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.gov.uk (RSA 2048)",
+    "GlobalSign RSA OV SSL CA 2018 (RSA 2048)",
+    "GlobalSign (RSA 2048)"
+   ]
+  },
+  {
+   "host": "canada.ca",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www1.canada.ca (RSA 2048)",
+    "Entrust OV TLS Issuing RSA CA 2 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "europa.eu",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "europa.eu (RSA 2048)",
+    "GlobalSign Atlas R46 OV TLS CA 2026 Q3 (RSA 4096)",
+    "GlobalSign Root R46 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "nist.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "nist.gov (ECDSA P-256)",
+    "YE1 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "cisa.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.homelandsecurity.gov (ECDSA P-256)",
+    "DigiCert Global G3 TLS ECC SHA384 2020 CA1 (ECDSA P-384)",
+    "DigiCert Global Root G3 (ECDSA P-384)"
+   ]
+  },
+  {
+   "host": "usps.com",
+   "group": "Government",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "usps.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "dmv.ca.gov",
+   "group": "Government",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.dmv.ca.gov (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "wikipedia.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.wikipedia.org (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "en.wikipedia.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.wikipedia.org (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "mozilla.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "mozilla.org (RSA 2048)",
+    "WR3 (RSA 2048)",
+    "GTS Root R1 (RSA 4096)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "gmail.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "gmail.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "mail.google.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "mail.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "docs.google.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "drive.google.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE2",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "*.google.com (ECDSA P-256)",
+    "WE2 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "notion.so",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "WE1",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "notion.so (ECDSA P-256)",
+    "WE1 (ECDSA P-256)",
+    "GTS Root R4 (ECDSA P-384)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "slack.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.slack.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "canva.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "canva.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "duolingo.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "duolingo.com (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "coursera.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "coursera.org (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "khanacademy.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "khanacademy.org (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "imdb.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "us.dd.imdb.com (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "hulu.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "*.hulu.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "disneyplus.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "disneyplus.com (RSA 2048)",
+    "WR3 (RSA 2048)",
+    "GTS Root R1 (RSA 4096)",
+    "GlobalSign Root CA (RSA 2048)"
+   ]
+  },
+  {
+   "host": "max.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "max.com (RSA 2048)",
+    "Amazon RSA 2048 M04 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "steampowered.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "steamcommunity.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "epicgames.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "epicgames.com (RSA 2048)",
+    "Amazon RSA 2048 M01 (RSA 2048)",
+    "Amazon Root CA 1 (RSA 2048)",
+    "Starfield Services Root Certificate Authority - G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "roblox.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "roblox.com (RSA 2048)",
+    "Sectigo Public Server Authentication CA OV R36 (RSA 3072)",
+    "Sectigo Public Server Authentication Root R46 (RSA 4096)",
+    "USERTrust RSA Certification Authority (RSA 4096)"
+   ]
+  },
+  {
+   "host": "xbox.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "surface.com (RSA 2048)",
+    "Microsoft TLS G2 RSA CA OCSP 10 (RSA 4096)",
+    "Microsoft TLS RSA Root G2 (RSA 4096)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "playstation.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": false,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "www.playstation.com (RSA 2048)",
+    "DigiCert Global G2 TLS RSA SHA256 2020 CA1 (RSA 2048)",
+    "DigiCert Global Root G2 (RSA 2048)"
+   ]
+  },
+  {
+   "host": "1password.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "1password.com (RSA 2048)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "bitwarden.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 2048",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "bitwarden.com (RSA 2048)",
+    "YR2 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "proton.me",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "ready",
+   "pq": true,
+   "leaf": "RSA 4096",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "proton.me (RSA 4096)",
+    "YR1 (RSA 2048)",
+    "Root YR (RSA 4096)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "letsencrypt.org",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "exposed",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": null,
+   "culpritKey": null,
+   "chain": [
+    "letsencrypt.org (ECDSA P-256)",
+    "YE2 (ECDSA P-384)",
+    "Root YE (ECDSA P-384)",
+    "ISRG Root X2 (ECDSA P-384)",
+    "ISRG Root X1 (RSA 4096)"
+   ]
+  },
+  {
+   "host": "example.com",
+   "group": "Everyday",
+   "ok": true,
+   "verdict": "blocked",
+   "pq": true,
+   "leaf": "ECDSA P-256",
+   "culprit": "Cloudflare TLS Issuing ECC CA 3",
+   "culpritKey": "ECDSA P-256",
+   "chain": [
+    "example.com (ECDSA P-256)",
+    "Cloudflare TLS Issuing ECC CA 3 (ECDSA P-256)",
+    "SSL.com TLS Transit ECC CA R2 (ECDSA P-384)",
+    "SSL.com TLS ECC Root CA 2022 (ECDSA P-384)"
+   ]
+  }
+ ]
+}
