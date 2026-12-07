@@ -54,7 +54,7 @@ function chainOf(leaf: Peer): Cert[] {
   while (c && c.fingerprint256 && !seen.has(c.fingerprint256)) {
     seen.add(c.fingerprint256);
     const next = c.issuerCertificate as Peer | undefined;
-    const selfSigned = !next || next.fingerprint256 === c.fingerprint256;
+    const selfSigned: boolean = !next || next.fingerprint256 === c.fingerprint256;
     const key = keyOf(c);
     const s = c.subject as unknown as Record<string, string> | undefined;
     out.push({

@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { daysLeft, judge, type Cert } from "./check.ts";
 
-const cert = (role: Cert["role"], curve: string | null, name = role): Cert => ({
+const cert = (role: Cert["role"], curve: string | null, name: string = role): Cert => ({
   role,
   name,
   key: curve ? { kind: "ec", curve, label: `ECDSA ${curve}` } : { kind: "rsa", bits: 2048, label: "RSA 2048" },
