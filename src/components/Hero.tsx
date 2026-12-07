@@ -16,31 +16,31 @@ function dots(left: string, right: string, width = 46) {
 
 function linesFor(r: Result): Line[] {
   const out: Line[] = [
-    { text: dots(`resolve ${r.host}`, r.ip) },
-    { text: dots("handshake", r.protocol ?? "unknown") },
+    { text: dots(`find ${r.host}`, r.ip) },
+    { text: dots("connect", r.protocol ?? "unknown") },
   ];
   for (const c of r.chain) {
     const tag = c.role === "leaf" ? "site" : c.role === "root" ? "root" : "ca";
     const name = c.name.length > 26 ? c.name.slice(0, 25) + "…" : c.name;
     const bad = c.p256 && c.role !== "leaf";
-    out.push({ text: dots(`${tag.padEnd(4)} ${name}`, c.key.label) + (bad ? "  distrusted" : c.p256 ? "  move off" : "  ok"), tone: bad ? "bad" : c.p256 ? "warn" : "ok" });
+    out.push({ text: dots(`${tag.padEnd(4)} ${name}`, c.key.label) + (bad ? "  blocked" : c.p256 ? "  change" : "  ok"), tone: bad ? "bad" : c.p256 ? "warn" : "ok" });
   }
-  out.push({ text: dots("post-quantum key exchange", r.pq ? "yes" : "no") + (r.pq ? "  ok" : "  missing"), tone: r.pq ? "ok" : "warn" });
+  out.push({ text: dots("quantum-safe encryption", r.pq ? "yes" : "no") + (r.pq ? "  ok" : "  missing"), tone: r.pq ? "ok" : "warn" });
   return out;
 }
 
 function headline(r: Result, days: number) {
-  if (r.verdict === "blocked") return <>{r.host} <em>goes red in {days} days.</em></>;
-  if (r.verdict === "exposed") return <>{r.host} <em>stays up, with homework.</em></>;
-  return <>{r.host} <em>is ready.</em></>;
+  if (r.verdict === "blocked") return <>Chrome will block {r.host} <em>in {days} days.</em></>;
+  if (r.verdict === "exposed") return <>{r.host} <em>will stay open.</em></>;
+  return <>{r.host} <em>is safe.</em></>;
 }
 
 function summary(r: Result) {
   if (r.verdict === "blocked")
-    return `Its certificate chain runs through ${r.culprit!.name}, a certificate authority that signs with P-256. From 15 March 2027 Chrome shows visitors a full-page warning instead of this site, unless the certificate is replaced first.`;
+    return `From March 15, visitors will see a full-page warning instead of the site. The cause is one certificate, ${r.culprit!.name}, that Chrome stops trusting that day. Replace it before then and nobody will ever notice.`;
   if (r.verdict === "exposed")
-    return "Chrome will keep opening it. The chain is clear of P-256 CAs, but there's still work Google asks site owners to do.";
-  return "No P-256 certificate authority in the chain, and the server already uses hybrid post-quantum key exchange.";
+    return "Chrome will keep opening it after March 15. Google still asks for one or two changes, listed below.";
+  return "Chrome will keep opening it after March 15, and it already uses quantum-safe encryption. Nothing to do.";
 }
 
 export function Hero({ initial }: { initial?: string }) {
@@ -100,10 +100,10 @@ export function Hero({ initial }: { initial?: string }) {
         const link = `${window.location.origin}/?h=${r.host}`;
         const text =
           r.verdict === "blocked"
-            ? `${r.host} will show a full-page warning in Chrome in ${answer.daysLeft} days. Its certificate chain runs through ${r.culprit!.name}, a P-256 CA. Check yours:`
+            ? `In ${answer.daysLeft} days, Chrome will show a red warning instead of ${r.host}. Will yours be next?`
             : r.verdict === "exposed"
-              ? `${r.host} survives Chrome's P-256 cutoff on 15 March, but still has work to do. Check yours:`
-              : `${r.host} is ready for Chrome's P-256 cutoff on 15 March. Check yours:`;
+              ? `${r.host} will still open in Chrome after March 15. Will yours?`
+              : `${r.host} is safe from Chrome's March 15 cutoff. Is yours?`;
         return { link, x: `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(link)}` };
       })()
     : null;
@@ -112,11 +112,11 @@ export function Hero({ initial }: { initial?: string }) {
     <div className="hero">
       <div>
         <h1>
-          On 15 March, Chrome stops trusting P-256.
-          <em>Will your site still open?</em>
+          Thousands of websites go red in Chrome on March 15.
+          <em>Is yours one of them?</em>
         </h1>
         <p className="lede">
-          Sites whose certificates come from a P-256 certificate authority get a full-page warning instead of the page. <strong>Gmail, ChatGPT, GitHub and Coinbase</strong> are on that path today. Miss the date and your visitors meet a red screen. Swap one certificate and they never notice.
+          Your customers won&apos;t see your site. They&apos;ll see a warning telling them it isn&apos;t safe. <strong>Gmail, ChatGPT, GitHub and Coinbase</strong> would all get it if March 15 were today. Find out in five seconds if yours will, and how to fix it before anyone notices.
         </p>
         <form
           className="prompt"
@@ -125,13 +125,13 @@ export function Hero({ initial }: { initial?: string }) {
             go(host);
           }}
         >
-          <span>&gt; ides check</span>
-          <input value={host} onChange={(e) => setHost(e.target.value)} placeholder="yoursite.com" spellCheck={false} autoCapitalize="none" autoComplete="off" aria-label="Website to check" />
-          <button type="submit">enter ↵</button>
+          <span>&gt;</span>
+          <input value={host} onChange={(e) => setHost(e.target.value)} placeholder="yourwebsite.com" spellCheck={false} autoCapitalize="none" autoComplete="off" aria-label="Your website" />
+          <button type="submit">Check my site ↵</button>
         </form>
         {!lines.length && (
           <div className="tries">
-            try{" "}
+            or try{" "}
             {TRIES.slice(0, 4).map((t) => (
               <button key={t} type="button" onClick={() => { setHost(t); go(t); }}>
                 {t}
@@ -155,7 +155,7 @@ export function Hero({ initial }: { initial?: string }) {
             <div className="actions">
               <a href={share!.x} target="_blank" rel="noreferrer">Post it on X</a>
               <button type="button" onClick={() => { navigator.clipboard.writeText(share!.link); setCopied(true); }}>
-                {copied ? "Link copied" : "Copy link"}
+                {copied ? "Link copied" : "Copy the link"}
               </button>
             </div>
             <ol className="steps">
