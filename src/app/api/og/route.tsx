@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import type { NextRequest } from "next/server";
 import { checkCached } from "@/lib/cached.ts";
-import { daysLeft, type Result } from "@/lib/check.ts";
+import { DEADLINE, daysLeft, within, type Result } from "@/lib/check.ts";
 import { normalizeHost } from "@/lib/host.ts";
 import index from "../../../../data/index.json";
 
@@ -29,7 +29,7 @@ export async function GET(req: NextRequest) {
   const [semi, medium] = await fonts;
 
   const line1 = r ? (r.verdict === "blocked" ? `Chrome will block ${r.host}` : r.verdict === "exposed" ? `${r.host} will stay open` : `${r.host} is safe`) : "Thousands of websites could go red in Chrome on March 15.";
-  const line2 = r ? (r.verdict === "blocked" ? `in ${days} days.` : r.verdict === "exposed" ? "after March 15, with fixes to make." : "after March 15.") : "Is yours one of them?";
+  const line2 = r ? (r.verdict === "blocked" ? `in ${within(days)}.` : r.verdict === "exposed" ? "after March 15, with fixes to make." : "after March 15.") : "Is yours one of them?";
   const color = r ? (r.verdict === "blocked" ? RED : r.verdict === "exposed" ? AMBER : GREEN) : MUTED;
   const foot = r?.culprit ? `Because of one certificate: ${r.culprit.name}${r.culprit.org && !r.culprit.name.includes(r.culprit.org) ? `, from ${r.culprit.org}` : ""}` : `${index.summary.blocked} of the ${index.summary.scanned} biggest sites would be blocked today`;
 
@@ -39,7 +39,7 @@ export async function GET(req: NextRequest) {
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, color: MUTED, fontWeight: 500 }}>
           <span style={{ color: "#ecebe6" }}>ides</span>
           <span>
-            <span style={{ color: RED, marginRight: 10 }}>{days}</span> days until March 15
+            <span style={{ color: RED, marginRight: 10 }}>{Math.max(0, Math.floor((DEADLINE - Date.now()) / 3_600_000)).toLocaleString("en-US")}</span> hours until Chrome starts blocking
           </span>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
