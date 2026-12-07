@@ -17,6 +17,7 @@ export type Cert = {
 export type Verdict = "blocked" | "exposed" | "ready";
 export type Result = {
   host: string;
+  ip: string;
   checkedAt: string;
   protocol: string | null;
   trusted: boolean;
@@ -126,7 +127,7 @@ export async function check(input: string, ms = 8000): Promise<Result> {
   socket.destroy();
   if (!peer || !peer.fingerprint256) throw new CheckError("tls", `${host} didn't send a certificate.`);
   const chain = chainOf(peer);
-  return { host, checkedAt: new Date().toISOString(), protocol, trusted, chain, pq, ...judge(chain, pq) };
+  return { host, ip, checkedAt: new Date().toISOString(), protocol, trusted, chain, pq, ...judge(chain, pq) };
 }
 
 export function daysLeft(now = Date.now()): number {
