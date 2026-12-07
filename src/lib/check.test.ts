@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { daysLeft, judge, type Cert } from "./check.ts";
+import { daysLeft, judge, within, type Cert } from "./check.ts";
 
 const cert = (role: Cert["role"], curve: string | null, name: string = role): Cert => ({
   role,
@@ -33,6 +33,15 @@ test("no post-quantum key exchange is exposed", () => {
 
 test("RSA chain with hybrid key exchange is ready", () => {
   assert.equal(judge([cert("leaf", null), cert("intermediate", null), cert("root", null)], true).verdict, "ready");
+});
+
+test("the deadline is told as the next round mark", () => {
+  assert.equal(within(98), "under 100 days");
+  assert.equal(within(59), "under 2 months");
+  assert.equal(within(20), "under 3 weeks");
+  assert.equal(within(5), "5 days");
+  assert.equal(within(1), "1 day");
+  assert.equal(within(0), "now");
 });
 
 test("the countdown hits zero on 15 March 2027 and stays there", () => {

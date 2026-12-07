@@ -2,7 +2,7 @@ import tls from "node:tls";
 import { CheckError, normalizeHost, resolvePublic } from "./host.ts";
 
 // Chrome stops trusting ECDSA P-256 CA keys at 00:00 UTC on this date (Chrome Security, 3 Dec 2026).
-export const DEADLINE = Date.UTC(2027, 2, 15);
+export { DEADLINE, daysLeft, within } from "./deadline.ts";
 export const PQ_GROUP = "X25519MLKEM768";
 
 export type Key = { kind: "ec" | "rsa" | "other"; curve?: string; bits?: number; label: string };
@@ -128,8 +128,4 @@ export async function check(input: string, ms = 8000): Promise<Result> {
   if (!peer || !peer.fingerprint256) throw new CheckError("tls", `${host} didn't send a certificate.`);
   const chain = chainOf(peer);
   return { host, ip, checkedAt: new Date().toISOString(), protocol, trusted, chain, pq, ...judge(chain, pq) };
-}
-
-export function daysLeft(now = Date.now()): number {
-  return Math.max(0, Math.ceil((DEADLINE - now) / 86_400_000));
 }
