@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Step } from "@/lib/advice.ts";
 import type { Result } from "@/lib/check.ts";
+import { within } from "@/lib/deadline.ts";
 import { Lock, type LockState } from "./Lock.tsx";
 
 type Line = { text: string; tone?: "ok" | "warn" | "bad" | "v" };
@@ -30,7 +31,7 @@ function linesFor(r: Result): Line[] {
 }
 
 function headline(r: Result, days: number) {
-  if (r.verdict === "blocked") return <>Chrome will block {r.host} <em>in {days} days.</em></>;
+  if (r.verdict === "blocked") return <>Chrome will block {r.host} <em>in {within(days)}.</em></>;
   if (r.verdict === "exposed") return <>{r.host} <em>will stay open.</em></>;
   return <>{r.host} <em>is safe.</em></>;
 }
@@ -100,7 +101,7 @@ export function Hero({ initial }: { initial?: string }) {
         const link = `${window.location.origin}/?h=${r.host}`;
         const text =
           r.verdict === "blocked"
-            ? `In ${answer.daysLeft} days, Chrome will show a red warning instead of ${r.host}. Will yours be next?`
+            ? `In ${within(answer.daysLeft)}, Chrome will show a red warning instead of ${r.host}. Will yours be next?`
             : r.verdict === "exposed"
               ? `${r.host} will still open in Chrome after March 15. Will yours?`
               : `${r.host} is safe from Chrome's March 15 cutoff. Is yours?`;

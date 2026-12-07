@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Countdown } from "@/components/Countdown.tsx";
 import { Hero } from "@/components/Hero.tsx";
-import { daysLeft } from "@/lib/check.ts";
+import { daysLeft, within } from "@/lib/check.ts";
 import { normalizeHost } from "@/lib/host.ts";
 import index from "../../data/index.json";
 
@@ -49,9 +50,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
     <main className="wrap" id="top">
       <div className="status">
         <b>ides</b>
-        <span>
-          <span className="r">{days}</span> days until March 15
-        </span>
+        <Countdown />
         <span>
           {summary.blocked} of the {summary.scanned} biggest sites would be blocked today
         </span>
@@ -174,7 +173,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
 
       <section className="close">
         <h2>
-          {days} days goes fast.
+          {within(days)[0].toUpperCase() + within(days).slice(1)} left.
           <em>Check your site before your customers find out the hard way.</em>
         </h2>
         <a className="go" href="#top">Check my site</a>
