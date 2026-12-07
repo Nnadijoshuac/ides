@@ -112,7 +112,7 @@ export function Hero({ initial }: { initial?: string }) {
     <div className="hero">
       <div>
         <h1>
-          Thousands of websites go red in Chrome on March 15.
+          Thousands of websites could go red in Chrome on March 15.
           <em>Is yours one of them?</em>
         </h1>
         <p className="lede">

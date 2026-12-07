@@ -28,7 +28,7 @@ export async function GET(req: NextRequest) {
   const days = daysLeft();
   const [semi, medium] = await fonts;
 
-  const line1 = r ? (r.verdict === "blocked" ? `Chrome will block ${r.host}` : r.verdict === "exposed" ? `${r.host} will stay open` : `${r.host} is safe`) : "Thousands of websites go red in Chrome on March 15.";
+  const line1 = r ? (r.verdict === "blocked" ? `Chrome will block ${r.host}` : r.verdict === "exposed" ? `${r.host} will stay open` : `${r.host} is safe`) : "Thousands of websites could go red in Chrome on March 15.";
   const line2 = r ? (r.verdict === "blocked" ? `in ${days} days.` : r.verdict === "exposed" ? "after March 15, with fixes to make." : "after March 15.") : "Is yours one of them?";
   const color = r ? (r.verdict === "blocked" ? RED : r.verdict === "exposed" ? AMBER : GREEN) : MUTED;
   const foot = r?.culprit ? `Because of one certificate: ${r.culprit.name}${r.culprit.org && !r.culprit.name.includes(r.culprit.org) ? `, from ${r.culprit.org}` : ""}` : `${index.summary.blocked} of the ${index.summary.scanned} biggest sites would be blocked today`;

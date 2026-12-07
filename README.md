@@ -3,7 +3,7 @@
 <h1 align="center">Ides</h1>
 
 <p align="center">
-  <strong>Thousands of websites go red in Chrome on March 15. Is yours one of them?</strong><br>
+  <strong>Thousands of websites could go red in Chrome on March 15. Is yours one of them?</strong><br>
   Type a website. In about a second you'll know if Chrome will block it, why, and how to fix it.
 </p>
 
@@ -25,7 +25,9 @@
 
 On December 3, 2026 the Chrome Security Team set a date. From **March 15, 2027**, Chrome stops trusting certificate authorities that sign with **ECDSA P-256**. Any site whose certificate chain runs through one gets a full-page warning instead of the site.
 
-That came days after Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the web. P-256 is one of the most common kinds. Most site owners never picked it; their host did.
+Chrome's note to certificate companies puts the size at about 25% of all certificates it trusts. Most of those expire before March 15 anyway, so sites get fixed when they renew, as long as the new certificate comes from a different intermediate. The ones that don't will go red.
+
+The deadline came days after Anthropic and OpenAI said their models had found weaknesses in some of the cryptography that protects the web. P-256 is one of the most common kinds. Most site owners never picked it; their host did.
 
 Ides answers one question for any site: **will Chrome still open it on March 15?**
 
