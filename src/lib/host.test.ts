@@ -16,10 +16,10 @@ test("things that aren't websites are refused", () => {
 });
 
 test("only public addresses are allowed", () => {
-  for (const ip of ["10.0.0.1", "127.0.0.1", "169.254.169.254", "172.20.1.1", "192.168.1.1", "100.64.0.1", "0.0.0.0", "::1", "fd00::1", "fe80::1", "::ffff:10.0.0.1"]) {
+  for (const ip of ["10.0.0.1", "127.0.0.1", "169.254.169.254", "172.20.1.1", "192.168.1.1", "100.64.0.1", "0.0.0.0", "::1", "fd00::1", "fe80::1", "::ffff:10.0.0.1", "192.0.2.1"]) {
     assert.equal(isPublicAddress(ip), false, ip);
   }
-  for (const ip of ["140.82.112.3", "104.16.132.229", "2606:4700::6810:84e5"]) {
+  for (const ip of ["192.0.66.108", "140.82.112.3", "104.16.132.229", "2606:4700::6810:84e5"]) {
     assert.equal(isPublicAddress(ip), true, ip);
   }
 });

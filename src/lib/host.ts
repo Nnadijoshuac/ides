@@ -22,13 +22,15 @@ export function normalizeHost(input: string): string | null {
 // We only ever connect to public addresses, so the checker can't be pointed at someone's internal network.
 export function isPublicAddress(ip: string): boolean {
   if (isIP(ip) === 4) {
-    const [a, b] = ip.split(".").map(Number);
+    const [a, b, c] = ip.split(".").map(Number);
     if (a === 0 || a === 10 || a === 127) return false;
     if (a === 100 && b >= 64 && b <= 127) return false;
     if (a === 169 && b === 254) return false;
     if (a === 172 && b >= 16 && b <= 31) return false;
     if (a === 192 && b === 168) return false;
-    if (a === 192 && b === 0) return false;
+    if (a === 192 && b === 0 && (c === 0 || c === 2)) return false;
+    if (a === 198 && b === 51 && c === 100) return false;
+    if (a === 203 && b === 0 && c === 113) return false;
     if (a === 198 && (b === 18 || b === 19)) return false;
     if (a >= 224) return false;
     return true;
