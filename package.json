@@ -9,7 +9,7 @@
     "build": "next build",
     "start": "next start --port 3200",
     "typecheck": "tsc --noEmit",
-    "test": "node --test --experimental-strip-types src/lib/*.test.ts",
+    "test": "node --test --experimental-strip-types \"src/**/*.test.ts\"",
     "check": "node --experimental-strip-types scripts/check.ts",
     "scan": "node --experimental-strip-types scripts/scan.ts"
   }
