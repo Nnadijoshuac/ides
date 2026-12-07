@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Hero } from "@/components/Hero.tsx";
 import { daysLeft } from "@/lib/check.ts";
@@ -26,6 +27,18 @@ const SIGNER_NAMES: Record<string, string> = {
 };
 
 const mark = { blocked: "■", exposed: "▪", ready: "·" } as Record<string, string>;
+
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ h?: string }> }): Promise<Metadata> {
+  const { h } = await searchParams;
+  const host = h ? normalizeHost(h) : null;
+  const image = host ? `/api/og?h=${encodeURIComponent(host)}` : "/api/og";
+  const title = host ? `Will Chrome block ${host} on March 15?` : "Will Chrome block your website on March 15?";
+  return {
+    title,
+    openGraph: { title, images: [{ url: image, width: 1200, height: 630 }] },
+    twitter: { card: "summary_large_image", title, images: [image] },
+  };
+}
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ h?: string }> }) {
   const { h } = await searchParams;
