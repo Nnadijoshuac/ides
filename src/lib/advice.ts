@@ -13,40 +13,40 @@ function issuerHint(name: string, org?: string): string {
   if (/amazon/.test(n)) return "It comes from Amazon. Request a new certificate in ACM with an RSA or P-384 key and attach it to your load balancer or CloudFront.";
   if (/globalsign/.test(n)) return "It comes from GlobalSign. Ask them to reissue it from an RSA or P-384 intermediate.";
   if (/apple/.test(n)) return "It comes from Apple's own CA, so only Apple can swap it.";
-  return "Ask whoever issues your certificate to reissue it from an intermediate that uses RSA or P-384.";
+  return "Ask whoever issues your certificate for one signed with RSA or P-384 instead.";
 }
 
 export function advise(r: Result): Step[] {
   const steps: Step[] = [];
   if (r.culprit) {
     steps.push({
-      title: `Replace the certificate before 15 March 2027`,
-      body: `Your chain runs through ${r.culprit.name}, which signs with a P-256 key. Chrome stops trusting it on that date and shows your visitors a full-page warning instead of your site. ${issuerHint(r.culprit.name, r.culprit.org)}`,
+      title: "Get a new certificate before March 15",
+      body: `${r.culprit.name} vouches for your site with a P-256 key, and Chrome stops trusting those on March 15. ${issuerHint(r.culprit.name, r.culprit.org)}`,
     });
     steps.push({
-      title: "If you run your own certificates",
-      body: "Let's Encrypt's P-384 and RSA chains are not affected. Renew with a P-384 key:",
+      title: "Run your own certificates?",
+      body: "Let's Encrypt's P-384 and RSA certificates aren't affected. Renew with this:",
       code: "certbot renew --force-renewal --key-type ecdsa --elliptic-curve secp384r1",
     });
   }
   if (r.leafP256) {
     steps.push({
-      title: "Move your own key off P-256",
-      body: "Chrome won't block a P-256 key on your own certificate, but Google asks site owners to move off it, and Let's Encrypt now suggests P-384 or RSA-3072 by default. Caddy users can set it once:",
+      title: "Switch your own key",
+      body: "Your own certificate uses P-256 too. Chrome won't block it for that, but Google and Let's Encrypt both ask sites to move to P-384. On Caddy it's one setting:",
       code: "{\n  key_type p384\n}",
     });
   }
   if (!r.pq) {
     steps.push({
-      title: "Turn on post-quantum key exchange",
-      body: "Your server doesn't accept X25519MLKEM768, the hybrid key exchange Chrome and Firefox already offer. Anyone recording your traffic today could decrypt it later. With OpenSSL 3.5 or newer, nginx needs one line:",
+      title: "Turn on quantum-safe encryption",
+      body: "Chrome and Firefox already offer it, but your server doesn't accept it yet. Without it, someone recording your traffic today could read it years from now. On nginx with OpenSSL 3.5 or newer it's one line:",
       code: "ssl_ecdh_curve X25519MLKEM768:X25519:secp384r1;",
     });
   }
   if (!steps.length) {
     steps.push({
-      title: "Nothing to do for now",
-      body: "No P-256 keys in your chain and your server already speaks hybrid post-quantum key exchange. Check again after every certificate renewal, since a new certificate can come from a different intermediate.",
+      title: "Nothing to do",
+      body: "Check again after your next certificate renewal. A new certificate can come from a different issuer.",
     });
   }
   return steps;
