@@ -96,7 +96,8 @@ async function supportsPq(host: string, ip: string, ms: number): Promise<boolean
     s.destroy();
     return true;
   } catch (e) {
-    if (e instanceof CheckError && e.code === "tls") return false;
+    // Some servers just hang up when offered only a group they don't know.
+    if (e instanceof CheckError && (e.code === "tls" || e.code === "refused")) return false;
     throw e;
   }
 }
