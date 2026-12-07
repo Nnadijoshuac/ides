@@ -18,6 +18,7 @@ const signers = Object.entries(
   }, {}),
 ).sort((a, b) => b[1].length - a[1].length);
 const most = signers[0]?.[1].length ?? 1;
+const googleCount = signers.filter(([w]) => /^WE\d$/.test(w)).reduce((n, [, h]) => n + h.length, 0);
 
 const SIGNER_NAMES: Record<string, string> = {
   WE1: "WE1 · Google Trust Services",
@@ -36,10 +37,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
       <div className="status">
         <b>ides</b>
         <span>
-          <span className="r">{days}</span> days to 15 Mar 2027
+          <span className="r">{days}</span> days until March 15
         </span>
         <span>
-          {summary.blocked} of {summary.scanned} popular sites chain to a P-256 CA
+          {summary.blocked} of the {summary.scanned} biggest sites would be blocked today
         </span>
         <span className="spacer" />
         <a href="https://github.com/Nnadijoshuac/ides">source</a>
@@ -47,25 +48,36 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
 
       <Hero key={initial ?? "none"} initial={initial} />
 
+      <section className="block">
+        <p className="label">Why now</p>
+        <h2 className="big">
+          AI found cracks in the math that keeps the internet private.
+          <em>Chrome set a date.</em>
+        </h2>
+        <p className="sub">
+          This month Anthropic and OpenAI said their AI models had found weaknesses in some of the cryptography that protects the web. Google responded with a deadline: from March 15, Chrome stops trusting certificates signed with P-256, one of the most common kinds. Every site that depends on one gets the red warning.
+        </p>
+      </section>
+
       <section className="block" id="list">
         <p className="label">The list</p>
         <h2 className="big">
-          {summary.blocked} sites you use every day are on it.
-          <em>Checked on {scanned}. Most will fix it in time.</em>
+          Would your favorite apps make it?
+          <em>{summary.blocked} of {summary.scanned} wouldn&apos;t, if March 15 were today.</em>
         </h2>
         <p className="sub">
-          We ran the same check on {summary.scanned} of the sites people log in to, pay with and build on. Red ones chain to a P-256 certificate authority right now, so Chrome would block them if nothing changes before 15 March. Click any of them to check it live.
+          We checked the sites people bank, shop and work on, on {scanned}. Red means Chrome would block it today. Most have time to fix it. Tap any name to check it again right now.
         </p>
         <div className="counts">
           <div className="r"><b>{summary.blocked}</b>would be blocked</div>
-          <div className="a"><b>{summary.exposed}</b>open, with homework</div>
-          <div className="g"><b>{summary.ready}</b>ready</div>
-          <div><b>{summary.pq}</b>speak post-quantum</div>
+          <div className="a"><b>{summary.exposed}</b>open, with fixes to make</div>
+          <div className="g"><b>{summary.ready}</b>safe</div>
+          <div><b>{summary.pq}</b>use quantum-safe encryption</div>
         </div>
         <div className="legend">
-          <span className="r">■ blocked</span>
-          <span className="a">▪ P-256 key or no post-quantum</span>
-          <span className="g">· ready</span>
+          <span className="r">■ would be blocked</span>
+          <span className="a">▪ open, with fixes to make</span>
+          <span className="g">· safe</span>
         </div>
         <div className="wall">
           {groups.map((g) => (
@@ -76,7 +88,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
                   .filter((r) => r.group === g && r.ok)
                   .map((r) => (
                     <li key={r.host} className={r.verdict}>
-                      <Link href={`/?h=${r.host}`} scroll title={r.culprit ? `Chains to ${r.culprit}` : undefined} style={{ textDecoration: "none" }}>
+                      <Link href={`/?h=${r.host}`} scroll title={r.culprit ? `Depends on ${r.culprit}` : undefined} style={{ textDecoration: "none" }}>
                         <span className="dot">{mark[r.verdict ?? ""]}</span> <span className="h">{r.host}</span>
                       </Link>
                     </li>
@@ -88,13 +100,13 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
       </section>
 
       <section className="block">
-        <p className="label">Who signs them</p>
+        <p className="label">Who to blame</p>
         <h2 className="big">
-          A handful of intermediates.
-          <em>Thousands of sites behind each one.</em>
+          Most of these sites never chose P-256.
+          <em>Their web host chose it for them.</em>
         </h2>
         <p className="sub">
-          Most sites never chose P-256. Their host or CDN picked the certificate for them, so one swap at Google Trust Services or Sectigo moves thousands of sites at once.
+          A few companies issue the certificates for millions of sites. Google&apos;s cover {googleCount} of the {summary.blocked} on our list. When Google swaps them, all of those sites are fixed at once.
         </p>
         <div className="signers">
           {signers.map(([who, hosts]) => (
@@ -112,47 +124,47 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ h
       </section>
 
       <section className="block">
-        <p className="label">How the check works</p>
+        <p className="label">How it works</p>
         <h2 className="big">
-          Three questions per site.
-          <em>Asked live, from our server to yours.</em>
+          Three questions about your site.
+          <em>Answered live, in about a second.</em>
         </h2>
         <ol className="how">
           <li>
-            <h3>Which CAs sign it?</h3>
-            <p>We open a real TLS connection and read every certificate the server sends, then look at each CA&apos;s key. Any P-256 key above your own certificate means a red screen in Chrome from 15 March.</p>
+            <h3>Who vouches for it?</h3>
+            <p>Every site has a chain of certificates vouching that it&apos;s real. We read each one. If any of them is signed with P-256, Chrome will block the site.</p>
           </li>
           <li>
-            <h3>What is your own key?</h3>
-            <p>Chrome won&apos;t block a P-256 key on your own certificate, but Google and Let&apos;s Encrypt both ask sites to move to P-384 or RSA.</p>
+            <h3>What lock does it use?</h3>
+            <p>Your own certificate can use P-256 too. Chrome won&apos;t block you for it, but Google wants it changed, so we tell you.</p>
           </li>
           <li>
-            <h3>Does it speak post-quantum?</h3>
-            <p>We open a second connection that offers only X25519MLKEM768. If the server accepts, traffic recorded today can&apos;t be read later.</p>
+            <h3>Is it ready for quantum computers?</h3>
+            <p>We check if your server accepts the quantum-safe encryption Chrome already offers. If it does, what your visitors send today can&apos;t be read years from now.</p>
           </li>
         </ol>
       </section>
 
       <section className="block">
-        <p className="label">What it can&apos;t see</p>
+        <p className="label">What we can&apos;t see</p>
         <ul className="limits">
-          <li>We check from one place. Big CDNs can hand different certificates to different regions or browsers.</li>
-          <li>Chrome builds its own path to a root. We report the chain your server sends, which is the part you control.</li>
-          <li>Google hasn&apos;t published the details of the P-256 weakness. Ides follows Chrome&apos;s announced rule and nothing more.</li>
-          <li>The list above is a snapshot. Click a site to check it again live.</li>
+          <li>We check from one place. Big networks can serve different certificates in different countries.</li>
+          <li>We read the certificates your server sends. Chrome can build a slightly different chain from its own list.</li>
+          <li>Google hasn&apos;t said exactly what&apos;s wrong with P-256. We follow the rule Chrome announced, nothing more.</li>
+          <li>The list is a snapshot. Tap a site to check it again live.</li>
         </ul>
         <p className="limits">
           Source:{" "}
-          <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS connections safe in Chrome</a>, Chrome Security Team, 3 December 2026.
+          <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS connections safe in Chrome</a>, Chrome Security Team, December 3, 2026.
         </p>
       </section>
 
       <section className="close">
         <h2>
-          {days} days is one renewal cycle.
-          <em>Check the sites you run before your visitors do.</em>
+          {days} days goes fast.
+          <em>Check your site before your customers find out the hard way.</em>
         </h2>
-        <a className="go" href="#top">&gt; ides check yoursite.com</a>
+        <a className="go" href="#top">Check my site</a>
       </section>
 
       <footer>
